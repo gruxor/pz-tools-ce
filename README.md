@@ -1,4 +1,5 @@
 # PZ Mapping Tools: Community Edition
+This repository would be impossible without the ongoing arduous work of **Tim Baker** and many others at TIS, as well as **Alree/Unjammer** who has worked toward making Project Zomboid mapping easier for everyone for years. You can find links to each of their respective repositories (that served as the foundation of this project) inside the "tiled" and "pzworlded" readmes, via the submoduled repos.
 
 ## What is this?
 This is a fork of the Project Zomboid mapping tools TileZed and WorldEd that merges some of the changes from Alree/Unjammer's popular "unofficial" builds with the current branch of the official tool repos, specifically in regards to Build 42. Additional fixes, additions, improvements, and so on have been built on top of this repository as well. For more information on the motive behind this, check out the **Goals** section further below.
@@ -6,6 +7,7 @@ This is a fork of the Project Zomboid mapping tools TileZed and WorldEd that mer
 All releases here are likely a work in progress, potentially unstable, and derived from two projects that are notoriously unstable to begin with, by no real fault of either upstream author. Keep this in mind and *back up your files often.*
 
 **This repository, the authors of its changes, and any releases found on this page are not associated with The Indie Stone in any way. Please do not bother their team(s) with complaints or reports about issues found or experienced while using these builds.**
+
 ### Discord
 Need help with the tools or want to show off your work? Join the [Unofficial Project Zomboid Mapping Discord](https://discord.gg/CFuNM8rtCp)!
 
@@ -45,7 +47,7 @@ The commit history between the three is a little messy (though hopefully less so
 - **(T/U/C): Up-to-date data for tilesheets, rules, configuration, etc.**, as well as some useful configurations/scripts from the mapping community.
 - **(C): New Windows-oriented build scripts** that actually work out of the box (sorry Linux/Mac users, you're on your own) with automatic dependency pathfinding, color-coded fancy output via a PowerShell wrapper, and less noisy/more usable build logs overall
 - **(C): Level selector is now numerical with +/- buttons**, which solves the issue Build 42's 64 levels introduced, which turned the level selector into a screen-spanning dropdown nightmare
-- **(C): Modified user-data handling to use a `.userdata` folder.** Functionally the same as the old `.TileZed` folder, but much less confusing and no longer creates folders a level above the tool directory (or in `C:/Users/` and so on). This rename should avoid conflicts with old data/missing data and is still configurable like before. Releases also ship with default data to avoid common issues (e.g. launching WorldEd before TileZed has created the data).
+- **(C): User data is now located in a shared `.userdata` folder.** Functionally the same as the old `.TileZed` folder, but much less confusing in name and no longer creates folders a level above the tool directory (or in `C:/Users/` and so on). This rename should avoid conflicts with old data/missing data and is still configurable like before. Releases also ship with default data to avoid common issues (e.g. launching WorldEd before TileZed has created the data).
 
 ### WorldEd
 - **(T): "Show Lot Floors Only" and map-browsing quality-of-life improvements** were added, including maps-dock filename filtering and better visual handling while editing.
