@@ -1,0 +1,8 @@
+[submodule "tiled"]
+	path = tiled
+	url = https://github.com/gruxor/tiled.git
+	branch = basements
+[submodule "pzworlded"]
+	path = pzworlded
+	url = https://github.com/gruxor/pzworlded.git
+	branch = basements
